@@ -93,7 +93,7 @@ The client label is the Underfive workspace name. The platform tag is the route 
 | not set yet on the hub record | Adhance Agency |
 | not set yet on the hub record | Outbound Edge |
 
-Zeal's Spectra Calendly event type: `ee833f53-8a71-4294-aa64-4890e3eab88a`. Zeal campaigns created before its start day are excluded; the list lives in scenarios 9875824 and 10063097, and the hub applies the same start day through `campaignsFrom`.
+Zeal's Spectra Calendly event type: `ee833f53-8a71-4294-aa64-4890e3eab88a`. Zeal campaigns created before its start day are excluded; the list was kept in scenarios 9875824 and 10063097, both now off, and the hub applies the same start day through `campaignsFrom`.
 
 ## Pipeline infrastructure Slack channels
 Context only. The record of alerts is `get_health`.
