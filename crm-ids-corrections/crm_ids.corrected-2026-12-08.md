@@ -59,7 +59,7 @@ iClosed booking clients (`bookingPath` iclosed) send every call to the hub from 
 ### Retired, off, do not turn back on
 Read live 8 December 2026, every one inactive: 9652484 Red Cell Calendly, 9528957 Regency Calendly, 9634193 NMRK, 9489573, 9507251, 10103844 SDR Queue brief writer (hook 4489427, wrote to the retired sheet).
 
-The Google Calendar booking path, scenario 9923022 with hook 4417003, is off with the rest of the BreakCold set. Hubrig and Shipwright booking alerts now run from 10063097.
+The Google Calendar booking path, scenario 9923022 with hook 4417003, is off with the rest of the BreakCold set. Hubrig and Shipwright booking notices now come from the hub itself; 10063097, which used to send them, is off as of 8 December 2026.
 
 History: BreakCold was cancelled on 27 October 2026; every BreakCold scenario (9923022, 9507708, 9484929, 9486028, 9486744, 9486752, 9485016) and its Make keychain are off and stay off.
 
